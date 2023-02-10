@@ -7,3 +7,11 @@ int main(){
     return 0;
 }
 ```
+
+```c
+#include <stdio.h>
+int main(){
+     printf("The text example");
+     return 0;
+}
+```
